@@ -1,0 +1,29 @@
+Registry records pulled: 111
+Ranked rows kept: 55
+Removed or consolidated (first applicable reason):
+  No drug or biological intervention: 2
+  Title does not explicitly name renal cancer: 20
+  Primary completion not an exact actual date: 4
+  No renal cell or kidney cancer condition: 26
+  Results before current primary completion date: 4
+
+All searches used the US National Library of Medicine registry. Terms can miss synonyms. Each NCT identifier counts once. The query returns live records that may change after this extract.
+Ranking: Records without a posting come first. Within each group the longest observed intervals come first, then trial ID.
+Method: The search selected completed phase 2 or 3 trials with actual primary completion in 2019–23, a renal cell or kidney cancer condition and explicit renal cancer or RCC title wording and a drug or biological arm. We measured days to the first posted results on ClinicalTrials.gov. Without a posting, days stop at 16 December 2026 and give only a lower bound. Each study had more than one year of observation.
+Limits: Primary completion is the last collection of primary outcome data. A registry posting is distinct from a journal paper or conference disclosure. No posting is evidence about this registry only. Studies can cover several cancers. The 365-day comparison is descriptive and does not assess compliance.
+
+10 random ranked rows, without replacement. Python seed 161226.
+Rank | Trial | Study | Days observed | Results posting | Primary completion | First results | Lead sponsor | Phase | Source URL
+15 | NCT03428217 | CANTATA: CB-839 With Cabozantinib vs. Cabozantinib With Placebo in Patients With Metastatic Renal Cell Carcinoma | 931 | Later | 2020-08-31 | 2023-03-20 | Calithera Biosciences, Inc | Phase 2 | https://clinicaltrials.gov/study/NCT03428217
+52 | NCT02579811 | Axitinib Given on an Individualized Schedule for Metastatic Renal Cell Cancer | 352 | Within 365 days | 2019-08-21 | 2020-08-07 | Case Comprehensive Cancer Center | Phase 2 | https://clinicaltrials.gov/study/NCT02579811
+55 | NCT03097328 | Study of TAK-228 In Patients With Previously Treated Metastatic Renal Cell Carcinoma | 219 | Within 365 days | 2021-07-20 | 2022-02-24 | Bradley A. McGregor, MD | Phase 2 | https://clinicaltrials.gov/study/NCT03097328
+31 | NCT03138512 | A Study Comparing Nivolumab, Nivolumab in Combination With Ipilimumab and Placebo in Participants With Localized Kidney Cancer Who Underwent Surgery to Remove Part of a Kidney | 447 | Later | 2023-09-28 | 2024-12-18 | Bristol-Myers Squibb | Phase 3 | https://clinicaltrials.gov/study/NCT03138512
+51 | NCT01896271 | High Dose IL-2 and Stereotactic Ablative Body Radiation Therapy for Metastatic Renal Cancer | 363 | Within 365 days | 2020-08-25 | 2021-08-23 | University of Texas Southwestern Medical Center | Phase 2 | https://clinicaltrials.gov/study/NCT01896271
+3 | NCT02960906 | A BIOmarker Driven Trial With Nivolumab and Ipilimumab or VEGFR tKi in Naïve Metastatic Kidney Cancer | 2130 | No posting seen | 2021-02-15 | None by cut-off | Association Pour La Recherche des Thérapeutiques Innovantes en Cancérologie | Phase 2 | https://clinicaltrials.gov/study/NCT02960906
+18 | NCT03141177 | A Study of Nivolumab Combined With Cabozantinib Compared to Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma | 804 | Later | 2020-02-12 | 2022-04-26 | Bristol-Myers Squibb | Phase 3 | https://clinicaltrials.gov/study/NCT03141177
+30 | NCT02019693 | A Phase 2 Study of the MET Kinase Inhibitor INC280 in Papillary Renal Cell Cancer | 459 | Later | 2021-12-17 | 2023-03-21 | National Cancer Institute (NCI) | Phase 2 | https://clinicaltrials.gov/study/NCT02019693
+20 | NCT03200717 | Study of Efficacy, Safety, and Quality of Life of Pazopanib in Patients With Advanced and/or Metastatic Renal Cell Carcinoma After Prior Checkpoint Inhibitor Treatment | 588 | Later | 2021-08-10 | 2023-03-21 | Novartis Pharmaceuticals | Phase 2 | https://clinicaltrials.gov/study/NCT03200717
+22 | NCT02432846 | Intratumoral Vaccination With Intuvax Pre-nephrectomy Followed by Sunitinib Post-nephrectomy vs Sunitinib Post-nephrectomy in Newly Diagnosed Metastatic Renal Cell Carcinoma (mRCC) | 568 | Later | 2021-01-31 | 2022-08-22 | Mendus | Phase 2 | https://clinicaltrials.gov/study/NCT02432846
+
+Sources
+ClinicalTrials.gov structured records https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BPhase%5D%28PHASE2+OR+PHASE3%29+AND+AREA%5BPrimaryCompletionDate%5DRANGE%5B2019-01-01%2C+2023-12-31%5D+AND+AREA%5BOverallStatus%5DCOMPLETED&countTotal=true&pageSize=1000&fields=NCTId%2CBriefTitle%2CCondition%2CInterventionName%2CInterventionType%2CStudyType%2CPhase%2COverallStatus%2CLeadSponsorName%2CStartDate%2CEnrollmentCount%2CEnrollmentType%2CPrimaryCompletionDate%2CPrimaryCompletionDateType%2CResultsFirstPostDate%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeTimeFrame%2CSecondaryOutcomeMeasure%2CSecondaryOutcomeTimeFrame%2CMinimumAge%2CMaximumAge%2CSex%2CLocationCountry%2CStudyFirstPostDate&query.cond=Renal+Cell+Carcinoma
